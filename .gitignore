@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+.virtual_documents/
+__pycache__/
+_to_delete/
+*.mp4
+lorenz_data.csv
